@@ -9,3 +9,5 @@ Our proof-of-function demonstration shows our device's check-up capabilities, wh
 > * Using a heart rate sensor, we can obtain and transmit the person's vitals.
 3. By allowing the person to interact with the device:
 > * The person can touch a sensor in the device, which transmits a 'touch' signal at will.
+
+The data is sent to our privately-owned webserver, which collects the data and shows it to a user of our services.
