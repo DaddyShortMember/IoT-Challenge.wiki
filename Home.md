@@ -1,4 +1,4 @@
-Welcome to ourIoT-Challenge wiki!
+Welcome to our IoT-Challenge wiki!
 We made FamiLink, a device that seeks to provide a means to interact and check-up on distant, isolated relatives, in order to remind them that you still care about them, and despite the distance and hardship, you're still with them.
 
 Our proof-of-function demonstration shows our device's check-up capabilities, which is:
