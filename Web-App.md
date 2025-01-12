@@ -1,0 +1,1 @@
+Our dashboard allows a user to track a person's vitals and environment. It is simple, and is intended to be expanded with more functionalities eventually.
